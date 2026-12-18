@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "url": "http://localhost:8000/healthz",
+  "start": "cd backend && uv run uvicorn hub.main:app --port 8000",
+  "stop": null,
+  "status": 200,
+  "error": null,
+  "seconds": 2.3,
+  "at": "2026-12-17T16:21:00.503Z",
+  "output": "INFO:     Started server process [3360318]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)\nINFO:     127.0.0.1:59390 - \"GET /healthz HTTP/1.1\" 200 OK\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [3360318]"
+}

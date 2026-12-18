@@ -1,0 +1,47 @@
+/* Admin projects, links and audit pages. */
+
+.admin-cell-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.admin-lock-chip { display: inline-flex; align-items: center; gap: 6px; }
+.admin-lock-chip svg { width: 14px; height: 14px; flex: none; }
+.admin-footnote { margin: 24px 0 0; color: #52525b; line-height: 1.6; }
+.admin-mono { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 14px; color: #52525b; }
+.admin-sub { display: block; margin-top: 4px; }
+.admin-muted-small { color: #71717a; font-size: 14px; }
+.table th.table__num, .table td.table__num { text-align: right; }
+
+.facts { display: grid; grid-template-columns: minmax(80px, 1fr) minmax(0, max-content); gap: 12px 16px; margin: 0; }
+.facts dt { color: #52525b; }
+.facts dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+
+.card__head-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.card__head-row .card__title { margin: 0; }
+.teams-editor__actions { display: flex; gap: 12px; }
+
+.project-links { margin: 0 0 16px; padding: 0; list-style: none; }
+.project-links li { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 6px 0; }
+
+.admin-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-bottom: 24px; }
+.admin-filters__label { font-weight: 500; }
+.admin-filters__team { display: flex; align-items: center; gap: 16px; min-width: 0; max-width: 100%; }
+.admin-filters__check { white-space: nowrap; }
+.admin-filters__check { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; }
+.admin-filters__check input { width: 18px; height: 18px; accent-color: #18181b; }
+.filter-chip {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 6px 4px 12px; border: 1px solid #d4d4d8;
+  border-radius: 999px; background: #fff;
+}
+.filter-chip__remove {
+  display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%;
+  background: #f4f4f5; color: #3f3f46; font: inherit; line-height: 1; cursor: pointer;
+}
+.filter-chip__remove:hover { background: #e4e4e7; }
+.filter-chip__remove:focus-visible { outline: 2px solid #18181b; outline-offset: 2px; }
+.admin-author__mark { margin-top: 6px; }
+.audit-actor { font-weight: 600; }
+.audit-when { color: #52525b; white-space: nowrap; }
+
+/* Cells start at the top as in the mockups; badges, chips and dates stay on one line. */
+.admin-main .table td { vertical-align: top; }
+.admin-lock-chip, .chip, .admin-main .cell--muted, .admin-main td.table__num { white-space: nowrap; }
+.admin-cell-row { align-items: baseline; }
+.admin-cell-row .chips { min-width: 0; }

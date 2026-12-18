@@ -1,0 +1,16 @@
+.git
+.env
+.env.local
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+backend/.venv
+backend/data
+data
+frontend/dist
+openspec
+.claude
+.agents
+e2e
+contract

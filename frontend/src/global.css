@@ -1,0 +1,19 @@
+/* Global base: the page has no default body margin; every page renders in Inter (bundled in main.tsx). */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

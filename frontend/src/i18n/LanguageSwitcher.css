@@ -1,0 +1,31 @@
+.language-switcher {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.language-switcher__option {
+  min-width: 32px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #52525b;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.language-switcher__option[aria-pressed='true'] {
+  background: #18181b;
+  color: #fff;
+}
+
+.language-switcher__option:focus-visible {
+  outline: 2px solid #18181b;
+  outline-offset: 1px;
+}

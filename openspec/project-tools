@@ -1,0 +1,3 @@
+node — sdd-kit tooling, the contract test (hub.mjs upload / status / pull), the frontend build and tests, Playwright E2E
+python3 — the backend and its tests (pytest)
+docker — PostgreSQL and the stack (docker compose) for the start check, the integration tests, the contract test and E2E

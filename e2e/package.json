@@ -1,0 +1,14 @@
+{
+  "name": "sdd-hub-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Playwright E2E tests of the Hub against the real backend on the database sdd-hub-e2e",
+  "scripts": {
+    "e2e:serve": "node serve.mjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.0.0"
+  }
+}

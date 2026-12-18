@@ -1,0 +1,6 @@
+{
+  "port": 8100,
+  "dbName": "sdd-hub-e2e",
+  "adminEmail": "e2e-configured-admin@example.test",
+  "sessionSecret": "e2e-session-secret-not-for-production"
+}

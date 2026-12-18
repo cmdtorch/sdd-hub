@@ -1,0 +1,24 @@
+# >>> sdd-kit >>>
+# openspec/, the shared parts of .claude/ and the OpenSpec skills are versioned (sdd-kit D6)
+.claude/settings.local.json
+.claude/tdd-guard/
+.claude/worktrees/
+# <<< sdd-kit <<<
+.env.local
+.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+backend/data/
+data/
+
+# Node
+node_modules/
+frontend/dist/
+dist/
+*.tsbuildinfo
+coverage/

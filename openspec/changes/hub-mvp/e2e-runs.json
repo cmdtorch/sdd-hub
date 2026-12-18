@@ -1,0 +1,2363 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-17T20:17:43.276Z",
+      "retries": 0,
+      "durationMs": 14549,
+      "playwrightMs": 13193,
+      "tests": [
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a project page address without a session opens the sign-in page and sends no project data",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Not signed in"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2171
+        },
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a developer opening an administration address gets \"Page not found\" and no admin data",
+          "line": 22,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Developer cannot open administration"
+              }
+            ]
+          },
+          "status": "failed",
+          "durationMs": 6808
+        }
+      ],
+      "appState": "ca4f7e7a322c567aa81f42ac1cb9a0d5c442d37d734721d3e442156a46115f2d",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:20:47.764Z",
+      "retries": 0,
+      "durationMs": 126750,
+      "playwrightMs": 125189,
+      "tests": [
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a project page address without a session opens the sign-in page and sends no project data",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Not signed in"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2329
+        },
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a developer opening an administration address gets \"Page not found\" and no admin data",
+          "line": 22,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Developer cannot open administration"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2002
+        },
+        {
+          "file": "e2e/tests/projects.spec.ts",
+          "title": "Anna creates Shop App: she is its owner, no team sees it, Igor from Billing does not see it",
+          "line": 14,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "projects",
+                "scenario": "Project created by a developer"
+              }
+            ]
+          },
+          "status": "failed",
+          "durationMs": 60081
+        },
+        {
+          "file": "e2e/tests/projects.spec.ts",
+          "title": "after creating Shop App the page shows the full token, \"Copy\" and the two export lines",
+          "line": 53,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "projects",
+                "scenario": "Token revealed after creation"
+              }
+            ]
+          },
+          "status": "failed",
+          "durationMs": 60093
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "2f2419b85812c3c434355cf2b5b69178f80a62d59260fb5895756a69eb97e019",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:21:07.188Z",
+      "retries": 0,
+      "durationMs": 14846,
+      "playwrightMs": 13465,
+      "tests": [
+        {
+          "file": "e2e/tests/projects.spec.ts",
+          "title": "Anna creates Shop App: she is its owner, no team sees it, Igor from Billing does not see it",
+          "line": 14,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "projects",
+                "scenario": "Project created by a developer"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 7099
+        },
+        {
+          "file": "e2e/tests/projects.spec.ts",
+          "title": "after creating Shop App the page shows the full token, \"Copy\" and the two export lines",
+          "line": 53,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "projects",
+                "scenario": "Token revealed after creation"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2447
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:21:34.355Z",
+      "retries": 0,
+      "durationMs": 12939,
+      "playwrightMs": 11474,
+      "tests": [
+        {
+          "file": "e2e/tests/client-links.spec.ts",
+          "title": "Anna creates \"Logo and export size\" with questions 9, 10 and 11: the change page lists it open for 7 days with \"Sent 0 of 3\"",
+          "line": 19,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-links",
+                "scenario": "Link created"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 3057
+        },
+        {
+          "file": "e2e/tests/client-links.spec.ts",
+          "title": "Igor, who sees Lumen CRM, closes Anna's link: it shows \"Closed\" and its client sees \"Answers closed\"",
+          "line": 41,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-links",
+                "scenario": "Colleague closes a link"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4325
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:22:12.602Z",
+      "retries": 0,
+      "durationMs": 17335,
+      "playwrightMs": 15954,
+      "tests": [
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "the client answers 5 of 7 and presses \"Send answers (5 of 7)\": the change page and the kit get the 5 answers, the link page shows \"Sent 5 of 7\"",
+          "line": 16,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Partial send"
+              }
+            ]
+          },
+          "status": "failed",
+          "durationMs": 7973
+        },
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "after Anna closes the link with 5 of 7 sent, the client page shows \"Answers closed\", who closed it and when, and \"Answers sent: 5 of 7\"",
+          "line": 63,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Closed by a developer"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2996
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/client-answering.spec.ts": "9fcab2ad76cabf016160f6811e2d30da6e72a416d9f39f73c27e36cfcede294c",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:22:32.435Z",
+      "retries": 0,
+      "durationMs": 15969,
+      "playwrightMs": 14391,
+      "tests": [
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "the client answers 5 of 7 and presses \"Send answers (5 of 7)\": the change page and the kit get the 5 answers, the link page shows \"Sent 5 of 7\"",
+          "line": 16,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Partial send"
+              }
+            ]
+          },
+          "status": "failed",
+          "durationMs": 9097
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/client-answering.spec.ts": "aa1f1de1563ce579899bd747da6700326a923a7da5b0fb28cba544c9ee47eeff",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:22:46.113Z",
+      "retries": 0,
+      "durationMs": 9373,
+      "playwrightMs": 8016,
+      "tests": [
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "the client answers 5 of 7 and presses \"Send answers (5 of 7)\": the change page and the kit get the 5 answers, the link page shows \"Sent 5 of 7\"",
+          "line": 16,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Partial send"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4065
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "152f38cd514ef511f5f14f2ace9de7a7c691f4528085bc099e42503426fc328e",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:23:18.756Z",
+      "retries": 0,
+      "durationMs": 8261,
+      "playwrightMs": 6795,
+      "tests": [
+        {
+          "file": "e2e/tests/change-tracking.spec.ts",
+          "title": "after the client sent C to question 1 its card shows C marked \"client\", the client answer with the send time and \"Answered by client\"",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "change-tracking",
+                "scenario": "Client answer shown"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2627
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "3e472f9121cfad4a9c7a1c16a4b56bbc6d2e427ea948d8b27aed93ea647ac939",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:23:28.554Z",
+      "retries": 0,
+      "durationMs": 9692,
+      "playwrightMs": 8265,
+      "tests": [
+        {
+          "file": "e2e/tests/teams.spec.ts",
+          "title": "Anna in Billing (Lumen CRM, Romashka site) and Mobile (Mobile Bank Lite, Lumen CRM) sees exactly those three projects",
+          "line": 5,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "teams",
+                "scenario": "Developer sees the union of team projects"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4335
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "3e472f9121cfad4a9c7a1c16a4b56bbc6d2e427ea948d8b27aed93ea647ac939",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:23:39.058Z",
+      "retries": 0,
+      "durationMs": 10382,
+      "playwrightMs": 8916,
+      "tests": [
+        {
+          "file": "e2e/tests/audit-log.spec.ts",
+          "title": "the client sends 5 of 7 answers on \"Invoice export: details\": the Audit page lists it by \"Client by link\" with the teams of Lumen CRM",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "audit-log",
+                "scenario": "Client send recorded"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4937
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "3e472f9121cfad4a9c7a1c16a4b56bbc6d2e427ea948d8b27aed93ea647ac939",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:26:56.737Z",
+      "retries": 0,
+      "durationMs": 60515,
+      "playwrightMs": 58914,
+      "tests": [
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "01-client-link: link page with a draft (1 of 7 answered)",
+          "line": 265,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 891
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "02-client-link-sent: link page after sending 5 of 7",
+          "line": 272,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 848
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "03-client-question: a question card of a draft",
+          "line": 279,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 852
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "04-client-question-sent: question 3 with the team answer after a send",
+          "line": 286,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 814
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "05-client-attachment: the PDF viewer",
+          "line": 293,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1816
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "06-client-review: review with 5 of 7 answered",
+          "line": 301,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 829
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "07-client-thanks: the page right after \"Send answers\"",
+          "line": 308,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 962
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "08-client-states: loading, load error, link closed, all answered",
+          "line": 316,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 2262
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "09-dev-login: sign-in page",
+          "line": 342,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 909
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "10-dev-projects: Anna's projects",
+          "line": 349,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 892
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "11-dev-new-project: the new project form",
+          "line": 357,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 956
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "12-dev-project: the changes of Lumen CRM",
+          "line": 365,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 940
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "13-dev-change: the change page with a sent link and a closed link",
+          "line": 373,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1574
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "14-dev-new-link: the new link form with locked questions",
+          "line": 381,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1090
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "15-dev-project-settings: token, members, archive",
+          "line": 391,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1057
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "16-dev-states: empty projects, project loading, stale upload, no questions, all answered, no changes",
+          "line": 399,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "failed",
+          "durationMs": 9171
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "17-admin-users: the users list",
+          "line": 445,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 999
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "18-admin-user: Anna's user page",
+          "line": 453,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1067
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "19-admin-add-user: the invitation form",
+          "line": 461,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1020
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "20-admin-teams: the teams list",
+          "line": 469,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 971
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "21-admin-team: the Billing team",
+          "line": 477,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 938
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "22-admin-projects: every project",
+          "line": 485,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 957
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "23-admin-project: Lumen CRM for the administrator",
+          "line": 493,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 976
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "24-admin-links: every client link",
+          "line": 501,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1115
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "25-admin-audit: the audit log",
+          "line": 509,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 988
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "6eabc775cec04643a9e17610dec502012cf81fa1c1860fd09edc7f05a98389ce",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:27:26.073Z",
+      "retries": 0,
+      "durationMs": 18306,
+      "playwrightMs": 16883,
+      "tests": [
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "16-dev-states: empty projects, project loading, stale upload, no questions, all answered, no changes",
+          "line": 399,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 4819
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:27:41.032Z",
+      "retries": 0,
+      "durationMs": 8963,
+      "playwrightMs": 7567,
+      "tests": [
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a project page address without a session opens the sign-in page and sends no project data",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Not signed in"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2017
+        },
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a developer opening an administration address gets \"Page not found\" and no admin data",
+          "line": 22,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Developer cannot open administration"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 1899
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:27:52.736Z",
+      "retries": 0,
+      "durationMs": 11593,
+      "playwrightMs": 10325,
+      "tests": [
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "the client answers 5 of 7 and presses \"Send answers (5 of 7)\": the change page and the kit get the 5 answers, the link page shows \"Sent 5 of 7\"",
+          "line": 16,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Partial send"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 3857
+        },
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "after Anna closes the link with 5 of 7 sent, the client page shows \"Answers closed\", who closed it and when, and \"Answers sent: 5 of 7\"",
+          "line": 63,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Closed by a developer"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2737
+        }
+      ],
+      "appState": "c7961844b47e7f31c8204f9c0aeba45dd22e2f8eabd1c649041c0e9b0df662f7",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4",
+        "e2e/tsconfig.json": "151f89e9e33fdc83543d325789b9d59e85a2e7b7663ad0faa286fb81b42b9e32"
+      }
+    },
+    {
+      "at": "2026-12-17T20:42:24.035Z",
+      "retries": 0,
+      "durationMs": 44826,
+      "playwrightMs": 43413,
+      "tests": [
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "01-client-link: link page with a draft (1 of 7 answered)",
+          "line": 265,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 866
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "02-client-link-sent: link page after sending 5 of 7",
+          "line": 272,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 818
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "03-client-question: a question card of a draft",
+          "line": 279,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 807
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "04-client-question-sent: question 3 with the team answer after a send",
+          "line": 286,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 818
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "05-client-attachment: the PDF viewer",
+          "line": 293,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1841
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "06-client-review: review with 5 of 7 answered",
+          "line": 301,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 799
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "07-client-thanks: the page right after \"Send answers\"",
+          "line": 308,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 945
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "08-client-states: loading, load error, link closed, all answered",
+          "line": 316,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 2465
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "09-dev-login: sign-in page",
+          "line": 342,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1026
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "10-dev-projects: Anna's projects",
+          "line": 349,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 967
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "11-dev-new-project: the new project form",
+          "line": 357,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 957
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "12-dev-project: the changes of Lumen CRM",
+          "line": 365,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 960
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "13-dev-change: the change page with a sent link and a closed link",
+          "line": 373,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1565
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "14-dev-new-link: the new link form with locked questions",
+          "line": 381,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1128
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "15-dev-project-settings: token, members, archive",
+          "line": 391,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1048
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "16-dev-states: empty projects, project loading, stale upload, no questions, all answered, no changes",
+          "line": 399,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 4776
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "17-admin-users: the users list",
+          "line": 446,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 957
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "18-admin-user: Anna's user page",
+          "line": 454,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1080
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "19-admin-add-user: the invitation form",
+          "line": 462,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1011
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "20-admin-teams: the teams list",
+          "line": 470,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 968
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "21-admin-team: the Billing team",
+          "line": 478,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 953
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "22-admin-projects: every project",
+          "line": 486,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 970
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "23-admin-project: Lumen CRM for the administrator",
+          "line": 494,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 973
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "24-admin-links: every client link",
+          "line": 502,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1003
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "25-admin-audit: the audit log",
+          "line": 510,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 990
+        }
+      ],
+      "appState": "04affe2222a2a50bb92b08cbdf8369d46b84e9a6ec2aeb7c2a3c225da6244861",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4"
+      }
+    },
+    {
+      "at": "2026-12-17T20:43:42.771Z",
+      "retries": 0,
+      "durationMs": 46515,
+      "playwrightMs": 45163,
+      "tests": [
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "01-client-link: link page with a draft (1 of 7 answered)",
+          "line": 265,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 905
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "02-client-link-sent: link page after sending 5 of 7",
+          "line": 272,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 837
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "03-client-question: a question card of a draft",
+          "line": 279,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 829
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "04-client-question-sent: question 3 with the team answer after a send",
+          "line": 286,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 846
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "05-client-attachment: the PDF viewer",
+          "line": 293,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1876
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "06-client-review: review with 5 of 7 answered",
+          "line": 301,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 865
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "07-client-thanks: the page right after \"Send answers\"",
+          "line": 308,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 937
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "08-client-states: loading, load error, link closed, all answered",
+          "line": 316,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 2415
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "09-dev-login: sign-in page",
+          "line": 342,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 923
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "10-dev-projects: Anna's projects",
+          "line": 349,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 908
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "11-dev-new-project: the new project form",
+          "line": 357,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 917
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "12-dev-project: the changes of Lumen CRM",
+          "line": 365,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 985
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "13-dev-change: the change page with a sent link and a closed link",
+          "line": 373,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1644
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "14-dev-new-link: the new link form with locked questions",
+          "line": 381,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1173
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "15-dev-project-settings: token, members, archive",
+          "line": 391,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1026
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "16-dev-states: empty projects, project loading, stale upload, no questions, all answered, no changes",
+          "line": 399,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 4857
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "17-admin-users: the users list",
+          "line": 446,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 991
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "18-admin-user: Anna's user page",
+          "line": 454,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1033
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "19-admin-add-user: the invitation form",
+          "line": 462,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 989
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "20-admin-teams: the teams list",
+          "line": 470,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1012
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "21-admin-team: the Billing team",
+          "line": 478,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 988
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "22-admin-projects: every project",
+          "line": 486,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1039
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "23-admin-project: Lumen CRM for the administrator",
+          "line": 494,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 990
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "24-admin-links: every client link",
+          "line": 502,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1069
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "25-admin-audit: the audit log",
+          "line": 510,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 972
+        }
+      ],
+      "appState": "eee8fb6679ce1af662d2eb06800424b8687704ba65644bf69f629053dce21225",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4"
+      }
+    },
+    {
+      "at": "2026-12-17T20:44:52.210Z",
+      "retries": 0,
+      "durationMs": 48811,
+      "playwrightMs": 47055,
+      "tests": [
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "01-client-link: link page with a draft (1 of 7 answered)",
+          "line": 265,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 899
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "02-client-link-sent: link page after sending 5 of 7",
+          "line": 272,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 861
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "03-client-question: a question card of a draft",
+          "line": 279,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 845
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "04-client-question-sent: question 3 with the team answer after a send",
+          "line": 286,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 865
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "05-client-attachment: the PDF viewer",
+          "line": 293,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1901
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "06-client-review: review with 5 of 7 answered",
+          "line": 301,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 855
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "07-client-thanks: the page right after \"Send answers\"",
+          "line": 308,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1011
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "08-client-states: loading, load error, link closed, all answered",
+          "line": 316,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 2427
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "09-dev-login: sign-in page",
+          "line": 342,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 958
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "10-dev-projects: Anna's projects",
+          "line": 349,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 976
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "11-dev-new-project: the new project form",
+          "line": 357,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1009
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "12-dev-project: the changes of Lumen CRM",
+          "line": 365,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1003
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "13-dev-change: the change page with a sent link and a closed link",
+          "line": 373,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1628
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "14-dev-new-link: the new link form with locked questions",
+          "line": 381,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1130
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "15-dev-project-settings: token, members, archive",
+          "line": 391,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1058
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "16-dev-states: empty projects, project loading, stale upload, no questions, all answered, no changes",
+          "line": 399,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 4898
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "17-admin-users: the users list",
+          "line": 446,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1106
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "18-admin-user: Anna's user page",
+          "line": 454,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1128
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "19-admin-add-user: the invitation form",
+          "line": 462,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1018
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "20-admin-teams: the teams list",
+          "line": 470,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1065
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "21-admin-team: the Billing team",
+          "line": 478,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1001
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "22-admin-projects: every project",
+          "line": 486,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 987
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "23-admin-project: Lumen CRM for the administrator",
+          "line": 494,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1002
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "24-admin-links: every client link",
+          "line": 502,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1116
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "25-admin-audit: the audit log",
+          "line": 510,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1051
+        }
+      ],
+      "appState": "222481f6ac97a0a28fc9364d340964b3ee7f6e76eb5b732df589a5304f3ebb9d",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4"
+      }
+    },
+    {
+      "at": "2026-12-17T20:47:11.595Z",
+      "retries": 0,
+      "durationMs": 61884,
+      "playwrightMs": 60368,
+      "tests": [
+        {
+          "file": "e2e/tests/audit-log.spec.ts",
+          "title": "the client sends 5 of 7 answers on \"Invoice export: details\": the Audit page lists it by \"Client by link\" with the teams of Lumen CRM",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "audit-log",
+                "scenario": "Client send recorded"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 5630
+        },
+        {
+          "file": "e2e/tests/change-tracking.spec.ts",
+          "title": "after the client sent C to question 1 its card shows C marked \"client\", the client answer with the send time and \"Answered by client\"",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "change-tracking",
+                "scenario": "Client answer shown"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2990
+        },
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "the client answers 5 of 7 and presses \"Send answers (5 of 7)\": the change page and the kit get the 5 answers, the link page shows \"Sent 5 of 7\"",
+          "line": 16,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Partial send"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4241
+        },
+        {
+          "file": "e2e/tests/client-answering.spec.ts",
+          "title": "after Anna closes the link with 5 of 7 sent, the client page shows \"Answers closed\", who closed it and when, and \"Answers sent: 5 of 7\"",
+          "line": 63,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-answering",
+                "scenario": "Closed by a developer"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2842
+        },
+        {
+          "file": "e2e/tests/client-links.spec.ts",
+          "title": "Anna creates \"Logo and export size\" with questions 9, 10 and 11: the change page lists it open for 7 days with \"Sent 0 of 3\"",
+          "line": 19,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-links",
+                "scenario": "Link created"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2786
+        },
+        {
+          "file": "e2e/tests/client-links.spec.ts",
+          "title": "Igor, who sees Lumen CRM, closes Anna's link: it shows \"Closed\" and its client sees \"Answers closed\"",
+          "line": 41,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "client-links",
+                "scenario": "Colleague closes a link"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4307
+        },
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a project page address without a session opens the sign-in page and sends no project data",
+          "line": 6,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Not signed in"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 1906
+        },
+        {
+          "file": "e2e/tests/developer-access.spec.ts",
+          "title": "a developer opening an administration address gets \"Page not found\" and no admin data",
+          "line": 22,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "developer-access",
+                "scenario": "Developer cannot open administration"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2294
+        },
+        {
+          "file": "e2e/tests/projects.spec.ts",
+          "title": "Anna creates Shop App: she is its owner, no team sees it, Igor from Billing does not see it",
+          "line": 14,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "projects",
+                "scenario": "Project created by a developer"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 7125
+        },
+        {
+          "file": "e2e/tests/projects.spec.ts",
+          "title": "after creating Shop App the page shows the full token, \"Copy\" and the two export lines",
+          "line": 53,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "projects",
+                "scenario": "Token revealed after creation"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 2343
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "01-client-link: link page with a draft (1 of 7 answered)",
+          "line": 265,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 880
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "02-client-link-sent: link page after sending 5 of 7",
+          "line": 272,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 889
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "03-client-question: a question card of a draft",
+          "line": 279,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 933
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "04-client-question-sent: question 3 with the team answer after a send",
+          "line": 286,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 845
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "05-client-attachment: the PDF viewer",
+          "line": 293,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1880
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "06-client-review: review with 5 of 7 answered",
+          "line": 301,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 862
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "07-client-thanks: the page right after \"Send answers\"",
+          "line": 308,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1007
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "08-client-states: loading, load error, link closed, all answered",
+          "line": 316,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 2347
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "09-dev-login: sign-in page",
+          "line": 342,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 860
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "10-dev-projects: Anna's projects",
+          "line": 349,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 904
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "11-dev-new-project: the new project form",
+          "line": 357,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 981
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "12-dev-project: the changes of Lumen CRM",
+          "line": 365,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 977
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "13-dev-change: the change page with a sent link and a closed link",
+          "line": 373,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1564
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "14-dev-new-link: the new link form with locked questions",
+          "line": 381,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1153
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "15-dev-project-settings: token, members, archive",
+          "line": 391,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1101
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "16-dev-states: empty projects, project loading, stale upload, no questions, all answered, no changes",
+          "line": 399,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 4886
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "17-admin-users: the users list",
+          "line": 446,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1132
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "18-admin-user: Anna's user page",
+          "line": 454,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1214
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "19-admin-add-user: the invitation form",
+          "line": 462,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1101
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "20-admin-teams: the teams list",
+          "line": 470,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1047
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "21-admin-team: the Billing team",
+          "line": 478,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1060
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "22-admin-projects: every project",
+          "line": 486,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1035
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "23-admin-project: Lumen CRM for the administrator",
+          "line": 494,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1031
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "24-admin-links: every client link",
+          "line": 502,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1120
+        },
+        {
+          "file": "e2e/tests/screens.spec.ts",
+          "title": "25-admin-audit: the audit log",
+          "line": 510,
+          "refs": {
+            "cases": [],
+            "scenarios": []
+          },
+          "status": "passed",
+          "durationMs": 1096
+        },
+        {
+          "file": "e2e/tests/teams.spec.ts",
+          "title": "Anna in Billing (Lumen CRM, Romashka site) and Mobile (Mobile Bank Lite, Lumen CRM) sees exactly those three projects",
+          "line": 5,
+          "refs": {
+            "cases": [],
+            "scenarios": [
+              {
+                "capability": "teams",
+                "scenario": "Developer sees the union of team projects"
+              }
+            ]
+          },
+          "status": "passed",
+          "durationMs": 4129
+        }
+      ],
+      "appState": "222481f6ac97a0a28fc9364d340964b3ee7f6e76eb5b732df589a5304f3ebb9d",
+      "testFiles": {
+        "e2e/.gitignore": "819fe3a619a37f6a20aa2e7279720133617e9fe1d5612d38d0492f1b31ab27c4",
+        "e2e/helpers/data.ts": "6a711fed92706e7c9449b27c3cdfa5d019e2ade550c2fbaab0bed876b3950aed",
+        "e2e/helpers/hub.ts": "586ad85e868672d7ba007cfc0f999f480add2d53954f9e0dec4c75534188ec48",
+        "e2e/hub-env.json": "15f960caa4f05ab571136d2a85edd7729b54056af06dd95c591197eb77394eaf",
+        "e2e/package-lock.json": "62a344d7efe69983002a03bec3d363a5ff886af002f7710b330c4bd28a6694f8",
+        "e2e/package.json": "8cd124f4d3e6050257281267ff800d373835e683d945cd86f3e8fffdf3ecf037",
+        "e2e/playwright.config.ts": "3fc318f6e1a33893cce510e0f56a243b81a99bfff255d84a20e004af1a1523ac",
+        "e2e/serve.mjs": "b5565b6add7ca825f57d27b6d412bac2de7ec457633a7d6b487ac53a6e6d595d",
+        "e2e/tests/audit-log.spec.ts": "78935cf9b5bfd28411259245afa8ceb9af04e2a1d9e9b3331cc6ca0c9cb3959f",
+        "e2e/tests/change-tracking.spec.ts": "7f46c64ff6529a96b4beaf1a74e9cba6114f6cbb1c7b56aff426321df1c9c9b2",
+        "e2e/tests/client-answering.spec.ts": "771edef50ecaea541c3b5e40cea1f2260aa2a9e9860029aa787a12ff6c507617",
+        "e2e/tests/client-links.spec.ts": "7cfed9979e70d1ecf43025f39beed6be679173a812052a0c1e52d11abc38713b",
+        "e2e/tests/developer-access.spec.ts": "a9cd0ca39eb69ccbf8e7f7fc553fa899a1eed10d218b352aeb227d96699de392",
+        "e2e/tests/projects.spec.ts": "f5b2ab02ed3084889e931743dfc69b646493fc8bd92f46ede479c2ae3170374c",
+        "e2e/tests/screens.spec.ts": "bf0340bb78bd05d737846870b57175d6cbe640bd3e53dd0b271f8fe3a7b67714",
+        "e2e/tests/teams.spec.ts": "2990db194c5b87b72f74b424101008d3f6f4ef09e6e3a6ef5d37013eb19176e4"
+      }
+    }
+  ]
+}
